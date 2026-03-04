@@ -1,0 +1,21 @@
+
+/* Class = "UIButton"; normalTitle = "Save"; ObjectID = "6h9-hJ-hNO"; */
+"6h9-hJ-hNO.normalTitle" = "حفظ";
+
+/* Class = "UILabel"; text = "Mobile Number During The Vacation"; ObjectID = "Nst-Fc-h6H"; */
+"Nst-Fc-h6H.text" = "رقم الهاتف المحمول أثناء الإجازة";
+
+/* Class = "UILabel"; text = "Notes"; ObjectID = "UzP-w0-PZU"; */
+"UzP-w0-PZU.text" = "ملاحظات";
+
+/* Class = "UILabel"; text = "Payment"; ObjectID = "dma-yV-MEU"; */
+"dma-yV-MEU.text" = "الدفع";
+
+/* Class = "UILabel"; text = "Locations"; ObjectID = "erb-px-Kbt"; */
+"erb-px-Kbt.text" = "المواقع";
+
+/* Class = "UILabel"; text = "AdDress During The  Employee"; ObjectID = "fif-zR-DKk"; */
+"fif-zR-DKk.text" = "العنوان أثناء العمل";
+
+/* Class = "UILabel"; text = "Substitute Employee"; ObjectID = "xy8-P5-3Lb"; */
+"xy8-P5-3Lb.text" = "الموظف البديل";

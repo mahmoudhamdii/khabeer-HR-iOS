@@ -1,0 +1,24 @@
+
+/* Class = "UILabel"; text = "Attendance time"; ObjectID = "4Vj-Zh-Hjq"; */
+"4Vj-Zh-Hjq.text" = "وقت الحضور";
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "4ys-Fc-Qrt"; */
+"4ys-Fc-Qrt.text" = "إختر الموقع";
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "Erd-Wk-HtD"; */
+"Erd-Wk-HtD.text" = "Label";
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "hcz-rq-8NH"; */
+"hcz-rq-8NH.text" = "Label";
+
+/* Class = "UILabel"; text = "Attend"; ObjectID = "q9m-YQ-opc"; */
+"q9m-YQ-opc.text" = "حضور";
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "syp-b7-ySZ"; */
+"syp-b7-ySZ.text" = "Label";
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "yke-7a-Qmp"; */
+"yke-7a-Qmp.text" = "Label";
+
+/* Class = "UILabel"; text = "Working hours"; ObjectID = "zt7-Nn-hgq"; */
+"zt7-Nn-hgq.text" = "وقت العمل";

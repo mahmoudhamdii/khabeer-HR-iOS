@@ -1,0 +1,13 @@
+
+"errorInConnection" = "Error in connection";
+"leave" = "Leave";
+"openLocation" = "Please open your location";
+"youAreAwayFromBranch" = "You are too far from the branch, please come closer or try again";
+"chooseBranchFirst" = "Please choose branch first";
+"loginFrom" = "Login From";
+"password" = "Password";
+"signin" = "Sign In";
+"username" = "User Name";
+"changeLanguage" = "Change Language";
+"log" = "Logout";
+"welc" = "Welcome, ";

@@ -1,0 +1,48 @@
+
+/* Class = "UILabel"; text = "Taken Balance"; ObjectID = "0gO-Ac-agO"; */
+"0gO-Ac-agO.text" = "رصيد مأخوذ";
+
+/* Class = "UILabel"; text = "Inpatient"; ObjectID = "5mU-qI-t6N"; */
+"5mU-qI-t6N.text" = "مريض داخلي";
+
+/* Class = "UILabel"; text = "0"; ObjectID = "DSS-b1-s0f"; */
+"DSS-b1-s0f.text" = "0";
+
+/* Class = "UILabel"; text = "0"; ObjectID = "MRK-fJ-iQH"; */
+"MRK-fJ-iQH.text" = "0";
+
+/* Class = "UILabel"; text = "0"; ObjectID = "Mcx-MX-roj"; */
+"Mcx-MX-roj.text" = "0";
+
+/* Class = "UILabel"; text = "Total Balance"; ObjectID = "N7S-TN-hP4"; */
+"N7S-TN-hP4.text" = "إجمالي الرصيد";
+
+/* Class = "UILabel"; text = "OutPatient"; ObjectID = "PDE-4n-Il1"; */
+"PDE-4n-Il1.text" = "العيادات الخارجية";
+
+/* Class = "UILabel"; text = "Operations"; ObjectID = "SUh-5I-dGP"; */
+"SUh-5I-dGP.text" = "عمليات";
+
+/* Class = "UILabel"; text = "0"; ObjectID = "Siz-FP-YBw"; */
+"Siz-FP-YBw.text" = "0";
+
+/* Class = "UILabel"; text = "Emergence Leave"; ObjectID = "dmT-Ah-9an"; */
+"dmT-Ah-9an.text" = "إجازة الظهور";
+
+/* Class = "UILabel"; text = "0"; ObjectID = "fbh-Ia-eLo"; */
+"fbh-Ia-eLo.text" = "0";
+
+/* Class = "UILabel"; text = "0"; ObjectID = "hYL-5x-eeo"; */
+"hYL-5x-eeo.text" = "0";
+
+/* Class = "UILabel"; text = "0"; ObjectID = "ie0-Kt-qbC"; */
+"ie0-Kt-qbC.text" = "0";
+
+/* Class = "UILabel"; text = "Vacation Period"; ObjectID = "ob3-0y-wvF"; */
+"ob3-0y-wvF.text" = "فترة اجازة";
+
+/* Class = "UILabel"; text = "Next"; ObjectID = "pAl-NJ-wvL"; */
+"pAl-NJ-wvL.text" = "التالي";
+
+/* Class = "UILabel"; text = "Rest Balance"; ObjectID = "sQf-9X-CIR"; */
+"sQf-9X-CIR.text" = "بقية الرصيد";

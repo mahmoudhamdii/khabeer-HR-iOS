@@ -1,0 +1,33 @@
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "1Ga-Zo-aaS"; */
+"1Ga-Zo-aaS.text" = "التخصص";
+
+/* Class = "UILabel"; text = "Sep 2019"; ObjectID = "8GV-Qm-HOh"; */
+"8GV-Qm-HOh.text" = "Sep 2019";
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "DaC-9f-nos"; */
+"DaC-9f-nos.text" = "0.0";
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "JcD-ye-pqR"; */
+"JcD-ye-pqR.text" = "0.0";
+
+/* Class = "UILabel"; text = "Total Salary"; ObjectID = "V4p-L4-yHp"; */
+"V4p-L4-yHp.text" = "اجمالي الراتب";
+
+/* Class = "UILabel"; text = "Gross Salary"; ObjectID = "X7T-HN-3wr"; */
+"X7T-HN-3wr.text" = "الراتب الكلى";
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "ZeW-lN-cq4"; */
+"ZeW-lN-cq4.text" = "0.0";
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "cOl-g4-AUf"; */
+"cOl-g4-AUf.text" = "الاسم";
+
+/* Class = "UILabel"; text = "Allowanes"; ObjectID = "fq5-6K-A4r"; */
+"fq5-6K-A4r.text" = "البدلات";
+
+/* Class = "UILabel"; text = "Deducations"; ObjectID = "tdf-5F-WiD"; */
+"tdf-5F-WiD.text" = "الخصومات";
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "z1u-eF-8Xn"; */
+"z1u-eF-8Xn.text" = "0.0";

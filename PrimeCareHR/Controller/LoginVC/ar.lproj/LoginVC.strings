@@ -1,0 +1,15 @@
+
+/* Class = "UILabel"; text = "Login Form"; ObjectID = "30S-aN-Y2m"; */
+"30S-aN-Y2m.text" = "تسجبل الدخول";
+
+/* Class = "UITextField"; placeholder = "User Name "; ObjectID = "7TI-OT-ymI"; */
+"7TI-OT-ymI.placeholder" = "اسم المستخدم ";
+
+/* Class = "UITextField"; placeholder = "Password"; ObjectID = "AY5-aN-s8e"; */
+"AY5-aN-s8e.placeholder" = "كلمه السر";
+
+/* Class = "UIButton"; normalTitle = "change Ln"; ObjectID = "IC1-4f-esi"; */
+"IC1-4f-esi.normalTitle" = "change Ln";
+
+/* Class = "UILabel"; text = "Sign In"; ObjectID = "l0H-xQ-0Aj"; */
+"l0H-xQ-0Aj.text" = "تسجيل الدخول";

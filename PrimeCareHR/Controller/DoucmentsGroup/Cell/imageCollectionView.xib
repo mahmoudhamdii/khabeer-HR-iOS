@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="17701" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="17703"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" id="gTV-IL-0wX" customClass="imageCollectionView" customModule="PrimeCareHR" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="295" height="201"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="295" height="201"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="t72-us-yGC" customClass="RoundUIView" customModule="PrimeCareHR" customModuleProvider="target">
+                        <rect key="frame" x="10" y="10" width="275" height="181"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="folder-2" translatesAutoresizingMaskIntoConstraints="NO" id="dpQ-Wq-L5s">
+                                <rect key="frame" x="0.0" y="0.0" width="275" height="181"/>
+                            </imageView>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="NGx-N5-PY8" customClass="RoundUIView" customModule="PrimeCareHR" customModuleProvider="target">
+                                <rect key="frame" x="215" y="121" width="40" height="40"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Fg7-aZ-oA2">
+                                        <rect key="frame" x="2.5" y="11.5" width="35.5" height="17"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="40" id="CAK-7Y-XHj"/>
+                                    <constraint firstItem="Fg7-aZ-oA2" firstAttribute="centerX" secondItem="NGx-N5-PY8" secondAttribute="centerX" id="Lx1-ps-Pg0"/>
+                                    <constraint firstAttribute="height" constant="40" id="NSx-2i-7TB"/>
+                                    <constraint firstItem="Fg7-aZ-oA2" firstAttribute="centerY" secondItem="NGx-N5-PY8" secondAttribute="centerY" id="wmW-6G-ZbF"/>
+                                </constraints>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                        <real key="value" value="20"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </view>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="W7o-I2-1sG">
+                                <rect key="frame" x="20" y="20" width="235" height="80"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="80" id="6FQ-Yt-dv5"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="W7o-I2-1sG" firstAttribute="top" secondItem="t72-us-yGC" secondAttribute="top" constant="20" id="008-iG-Tv6"/>
+                            <constraint firstItem="W7o-I2-1sG" firstAttribute="centerX" secondItem="t72-us-yGC" secondAttribute="centerX" id="5Gt-TV-N9T"/>
+                            <constraint firstAttribute="trailing" secondItem="W7o-I2-1sG" secondAttribute="trailing" constant="20" id="7H2-B2-WdN"/>
+                            <constraint firstAttribute="trailing" secondItem="dpQ-Wq-L5s" secondAttribute="trailing" id="J6S-IX-j8k"/>
+                            <constraint firstItem="dpQ-Wq-L5s" firstAttribute="leading" secondItem="t72-us-yGC" secondAttribute="leading" id="OLe-gD-WxE"/>
+                            <constraint firstItem="dpQ-Wq-L5s" firstAttribute="top" secondItem="t72-us-yGC" secondAttribute="top" id="bMR-5x-QRE"/>
+                            <constraint firstAttribute="trailing" secondItem="NGx-N5-PY8" secondAttribute="trailing" constant="20" id="qIl-5E-Fi0"/>
+                            <constraint firstAttribute="bottom" secondItem="dpQ-Wq-L5s" secondAttribute="bottom" id="xP6-3x-TX7"/>
+                            <constraint firstAttribute="bottom" secondItem="NGx-N5-PY8" secondAttribute="bottom" constant="20" id="xzy-lf-p3U"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                <real key="value" value="12"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="color" keyPath="borderColor">
+                                <color key="value" systemColor="systemGray4Color"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="number" keyPath="borderWidth">
+                                <real key="value" value="1"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <constraints>
+                <constraint firstItem="t72-us-yGC" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" constant="10" id="Dz8-79-Kh5"/>
+                <constraint firstAttribute="bottom" secondItem="t72-us-yGC" secondAttribute="bottom" constant="10" id="W2y-UI-oTA"/>
+                <constraint firstAttribute="trailing" secondItem="t72-us-yGC" secondAttribute="trailing" constant="10" id="iRG-PS-33A"/>
+                <constraint firstItem="t72-us-yGC" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" constant="10" id="vQc-pb-d4Q"/>
+            </constraints>
+            <size key="customSize" width="295" height="201"/>
+            <connections>
+                <outlet property="count" destination="Fg7-aZ-oA2" id="3OQ-nh-vpl"/>
+                <outlet property="name" destination="W7o-I2-1sG" id="mdo-BE-Ga7"/>
+            </connections>
+            <point key="canvasLocation" x="-39.855072463768117" y="99.441964285714278"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <image name="folder-2" width="512" height="512"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemGray4Color">
+            <color red="0.81960784313725488" green="0.81960784313725488" blue="0.83921568627450982" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>

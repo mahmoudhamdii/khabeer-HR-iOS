@@ -1,0 +1,15 @@
+
+/* Class = "UIButton"; configuration.title = "Change Language"; ObjectID = "77c-BT-d17"; */
+"77c-BT-d17.configuration.title" = "Change Language";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "77c-BT-d17"; */
+"77c-BT-d17.normalTitle" = "Button";
+
+/* Class = "UIButton"; normalTitle = "Logout"; ObjectID = "Nrf-n6-pAG"; */
+"Nrf-n6-pAG.normalTitle" = "Logout";
+
+/* Class = "UILabel"; text = "Mostafa ahmed elsayed"; ObjectID = "X6l-LE-lpj"; */
+"X6l-LE-lpj.text" = "Mostafa ahmed elsayed";
+
+/* Class = "UILabel"; text = "Welcome,"; ObjectID = "cBZ-hS-ftV"; */
+"cBZ-hS-ftV.text" = "Welcome,";

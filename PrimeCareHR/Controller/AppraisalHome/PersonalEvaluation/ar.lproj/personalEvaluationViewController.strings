@@ -1,0 +1,27 @@
+
+/* Class = "UILabel"; text = "Evaluation Type"; ObjectID = "0VO-nY-xFs"; */
+"0VO-nY-xFs.text" = "نوع التقييم";
+
+/* Class = "UILabel"; text = "Trans. date"; ObjectID = "3yI-En-iqc"; */
+"3yI-En-iqc.text" = " تاريخ الانتقال";
+
+/* Class = "UILabel"; text = "Start Date"; ObjectID = "9v1-uM-9rc"; */
+"9v1-uM-9rc.text" = "تاريخ البدايه";
+
+/* Class = "UIButton"; normalTitle = "Next"; ObjectID = "K5x-c2-Aze"; */
+"K5x-c2-Aze.normalTitle" = "التالي";
+
+/* Class = "UILabel"; text = "Evaluation Name"; ObjectID = "qP2-DD-YlR"; */
+"qP2-DD-YlR.text" = "اسم التقييم";
+
+/* Class = "UILabel"; text = "Trans Date"; ObjectID = "t5c-hc-X7f"; */
+"t5c-hc-X7f.text" = " تاريخ الانتقال";
+
+/* Class = "UILabel"; text = "Start Date"; ObjectID = "tAJ-Lg-aq0"; */
+"tAJ-Lg-aq0.text" = "تاريخ البدايه";
+
+/* Class = "UILabel"; text = "End Date"; ObjectID = "w21-yK-7wb"; */
+"w21-yK-7wb.text" = "تاريخ الانتهاء";
+
+/* Class = "UILabel"; text = "End Date"; ObjectID = "zg3-TW-B9d"; */
+"zg3-TW-B9d.text" = "تاريخ الانتهاء";

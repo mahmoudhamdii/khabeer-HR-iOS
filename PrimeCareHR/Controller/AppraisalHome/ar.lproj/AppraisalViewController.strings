@@ -1,0 +1,10 @@
+
+/* Class = "UILabel"; text = "PERSONAL EVALUATION"; ObjectID = "AXu-IS-Wiy"; */
+"AXu-IS-Wiy.text" = "تقييم شخصي ";
+
+/* Class = "UILabel"; text = "DIRECT HEAD EVALUATION"; ObjectID = "jZ6-73-MS6"; */
+"jZ6-73-MS6.text" = "تقييم رئيس مباشر";
+
+/* Class = "UILabel"; text = "COLLEAGUE EVALUATION"; ObjectID = "z6f-ZY-fJD"; */
+"z6f-ZY-fJD.text" = "تقييم زميل";
+

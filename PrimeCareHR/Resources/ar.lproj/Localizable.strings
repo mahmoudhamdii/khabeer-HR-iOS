@@ -1,0 +1,13 @@
+
+"errorInConnection" = "خطأ في الاتصال";
+"leave" = "إنصراف";
+"openLocation" = "من فضلك افتح الموقع";
+"youAreAwayFromBranch" = "انت بعيد جدا عن الفرع, من فضلك اقترب اكثر او حاول مرة اخرى";
+"chooseBranchFirst" = "من فضلك اختر الموقع اولا";
+"loginFrom" = "تسجيل الدخول من:";
+"password" = "كلمة المرور";
+"signin" = "تسجيل دخول";
+"username" = "اسم المستخدم";
+"changeLanguage" = "تغيير اللغة";
+"log" = "تسجيل الخروج";
+"welc" = "اهلا، ";

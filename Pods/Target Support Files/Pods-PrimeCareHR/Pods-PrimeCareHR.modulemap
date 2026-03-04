@@ -1,0 +1,6 @@
+framework module Pods_PrimeCareHR {
+  umbrella header "Pods-PrimeCareHR-umbrella.h"
+
+  export *
+  module * { export * }
+}

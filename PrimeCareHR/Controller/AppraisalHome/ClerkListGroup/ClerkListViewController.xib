@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21507" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21505"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="ClerkListViewController" customModule="PrimeCareHR" customModuleProvider="target">
+            <connections>
+                <outlet property="btnSearch" destination="Jb5-pD-ES1" id="S1R-uP-3Fh"/>
+                <outlet property="clerkTableViewList" destination="ojS-VS-xwF" id="DgX-9H-Kid"/>
+                <outlet property="searchDisplayController" destination="nfl-PJ-ibB" id="272-wa-4xf"/>
+                <outlet property="textFieldSearch" destination="vYt-1e-ASl" id="71F-pU-UlK"/>
+                <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="i5M-Pr-FkT">
+            <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="28" sectionFooterHeight="28" translatesAutoresizingMaskIntoConstraints="NO" id="ojS-VS-xwF">
+                    <rect key="frame" x="20" y="138" width="374" height="704"/>
+                    <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                </tableView>
+                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Jb5-pD-ES1">
+                    <rect key="frame" x="294" y="68" width="100" height="50"/>
+                    <color key="backgroundColor" systemColor="tintColor"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="50" id="NF5-RB-g0w"/>
+                        <constraint firstAttribute="width" constant="100" id="fsW-It-udU"/>
+                    </constraints>
+                    <state key="normal" title="Button"/>
+                    <buttonConfiguration key="configuration" style="plain" title="Search">
+                        <color key="baseForegroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    </buttonConfiguration>
+                    <connections>
+                        <action selector="search:" destination="-1" eventType="touchUpInside" id="YE7-a7-2cv"/>
+                    </connections>
+                </button>
+                <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="vYt-1e-ASl">
+                    <rect key="frame" x="20" y="68" width="266" height="50"/>
+                    <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                    <textInputTraits key="textInputTraits"/>
+                </textField>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="fnl-2z-Ty3"/>
+            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+            <constraints>
+                <constraint firstItem="vYt-1e-ASl" firstAttribute="bottom" secondItem="Jb5-pD-ES1" secondAttribute="bottom" id="1GR-Yq-HeU"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="Jb5-pD-ES1" secondAttribute="trailing" constant="20" id="6vW-XD-gPQ"/>
+                <constraint firstItem="ojS-VS-xwF" firstAttribute="top" secondItem="Jb5-pD-ES1" secondAttribute="bottom" constant="20" id="H38-Ky-gpY"/>
+                <constraint firstItem="Jb5-pD-ES1" firstAttribute="leading" secondItem="vYt-1e-ASl" secondAttribute="trailing" constant="8" id="PZE-Jj-DxX"/>
+                <constraint firstItem="ojS-VS-xwF" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" constant="20" id="eyo-4Y-iOW"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="bottom" secondItem="ojS-VS-xwF" secondAttribute="bottom" constant="20" id="pDj-aB-Dqi"/>
+                <constraint firstItem="Jb5-pD-ES1" firstAttribute="top" secondItem="fnl-2z-Ty3" secondAttribute="top" constant="20" id="sYf-1p-tE7"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="ojS-VS-xwF" secondAttribute="trailing" constant="20" id="sgU-lT-sJr"/>
+                <constraint firstItem="vYt-1e-ASl" firstAttribute="top" secondItem="Jb5-pD-ES1" secondAttribute="top" id="v5I-Vq-b9w"/>
+                <constraint firstItem="vYt-1e-ASl" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" constant="20" id="wfu-nb-D1f"/>
+            </constraints>
+            <point key="canvasLocation" x="-159.42028985507247" y="60.9375"/>
+        </view>
+        <searchDisplayController id="nfl-PJ-ibB">
+            <connections>
+                <outlet property="delegate" destination="-1" id="1BZ-Vk-WC9"/>
+                <outlet property="searchContentsController" destination="-1" id="gHa-rj-4ro"/>
+                <outlet property="searchResultsDataSource" destination="-1" id="KCm-hK-iAR"/>
+                <outlet property="searchResultsDelegate" destination="-1" id="3mY-GM-g75"/>
+            </connections>
+        </searchDisplayController>
+    </objects>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="tintColor">
+            <color red="0.0" green="0.47843137254901963" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>

@@ -1,0 +1,27 @@
+
+/* Class = "UILabel"; text = "Career Achievements"; ObjectID = "6Ze-wn-BXj"; */
+"6Ze-wn-BXj.text" = "الإنجازات المهنية";
+
+/* Class = "UILabel"; text = "Employee comment"; ObjectID = "8qu-BR-db4"; */
+"8qu-BR-db4.text" = "تعليق الموظف";
+
+/* Class = "UILabel"; text = "advice and warnings"; ObjectID = "FRE-fe-fN4"; */
+"FRE-fe-fN4.text" = "نصائح وتحذيرات";
+
+/* Class = "UILabel"; text = "Strengths"; ObjectID = "JnL-TD-gC1"; */
+"JnL-TD-gC1.text" = "نقاط القوة";
+
+/* Class = "UILabel"; text = "Weaknesses"; ObjectID = "L6w-Rp-40h"; */
+"L6w-Rp-40h.text" = "نقاط الضعف";
+
+/* Class = "UILabel"; text = "Required goals"; ObjectID = "Lup-8F-Z92"; */
+"Lup-8F-Z92.text" = "الأهداف المطلوبة";
+
+/* Class = "UIButton"; normalTitle = "Save"; ObjectID = "del-xO-tff"; */
+"del-xO-tff.normalTitle" = "يحفظ";
+
+/* Class = "UILabel"; text = "Evaluator comment"; ObjectID = "eIc-ZB-Q5h"; */
+"eIc-ZB-Q5h.text" = "تعليق المقيم";
+
+/* Class = "UILabel"; text = "TeamWork spirit skill"; ObjectID = "qME-GF-5oa"; */
+"qME-GF-5oa.text" = "مهارة روح العمل الجماعي";

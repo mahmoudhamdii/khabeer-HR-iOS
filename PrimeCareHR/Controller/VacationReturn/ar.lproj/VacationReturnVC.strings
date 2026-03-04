@@ -1,0 +1,51 @@
+
+/* Class = "UILabel"; text = "Notes"; ObjectID = "0v3-ux-czW"; */
+"0v3-ux-czW.text" = "ملاحظات";
+
+/* Class = "UILabel"; text = "Leave End Date"; ObjectID = "4RR-WX-yUd"; */
+"4RR-WX-yUd.text" = "تاريخ انتهاء الإجازة";
+
+/* Class = "UILabel"; text = "Leave End Date"; ObjectID = "5Pa-Aq-1K8"; */
+"5Pa-Aq-1K8.text" = "تاريخ انتهاء الإجازة";
+
+/* Class = "UILabel"; text = "Leave Type"; ObjectID = "BKB-Sf-BL0"; */
+"BKB-Sf-BL0.text" = "نوع الإجازة";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "EJv-QA-UPM"; */
+"EJv-QA-UPM.normalTitle" = "Button";
+
+/* Class = "UITextField"; placeholder = "Notes"; ObjectID = "Fjp-ph-6PN"; */
+"Fjp-ph-6PN.placeholder" = "ملاحظات";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "LRw-rz-Jqr"; */
+"LRw-rz-Jqr.normalTitle" = "Button";
+
+/* Class = "UIButton"; normalTitle = "Save"; ObjectID = "T3P-gt-lTI"; */
+"T3P-gt-lTI.normalTitle" = "حفظ";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "Tk5-rO-oTe"; */
+"Tk5-rO-oTe.normalTitle" = "Button";
+
+/* Class = "UILabel"; text = "Request Date"; ObjectID = "WAn-zZ-TUb"; */
+"WAn-zZ-TUb.text" = "تاريخ الطلب";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "ccR-7y-fDc"; */
+"ccR-7y-fDc.normalTitle" = "Button";
+
+/* Class = "UILabel"; text = "Leave Start Date"; ObjectID = "edH-yW-6an"; */
+"edH-yW-6an.text" = "ترك تاريخ البدء";
+
+/* Class = "UITextField"; placeholder = "Leave Type"; ObjectID = "hlv-vw-bSI"; */
+"hlv-vw-bSI.placeholder" = "نوع الإجازة";
+
+/* Class = "UILabel"; text = "Return Date"; ObjectID = "kQs-9J-8uy"; */
+"kQs-9J-8uy.text" = "تاريخ العودة";
+
+/* Class = "UILabel"; text = "Return Date"; ObjectID = "sMZ-hO-Ob1"; */
+"sMZ-hO-Ob1.text" = "تاريخ العودة";
+
+/* Class = "UILabel"; text = "Request Date"; ObjectID = "tb1-kI-vHX"; */
+"tb1-kI-vHX.text" = "تاريخ العودة";
+
+/* Class = "UILabel"; text = "Leave Start Date"; ObjectID = "wSy-y7-gsy"; */
+"wSy-y7-gsy.text" = "ترك تاريخ البدء";

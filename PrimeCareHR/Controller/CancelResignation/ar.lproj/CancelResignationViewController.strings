@@ -1,0 +1,63 @@
+
+/* Class = "UILabel"; text = "Resignation Number"; ObjectID = "4af-JG-NI1"; */
+"4af-JG-NI1.text" = "رقم الاستقالة";
+
+/* Class = "UILabel"; text = "Trans Date"; ObjectID = "5PM-6M-d1v"; */
+"5PM-6M-d1v.text" = "تاريخ الانتقال";
+
+/* Class = "UIButton"; normalTitle = "Save"; ObjectID = "7Mi-qu-Pp6"; */
+"7Mi-qu-Pp6.normalTitle" = "حفظ";
+
+/* Class = "UILabel"; text = "Notes"; ObjectID = "GNV-Pf-4FH"; */
+"GNV-Pf-4FH.text" = "Notes";
+
+/* Class = "UILabel"; text = "Trans Date"; ObjectID = "Oac-d7-dfp"; */
+"Oac-d7-dfp.text" = "Trans Date";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "UK7-Of-4Ls"; */
+"UK7-Of-4Ls.normalTitle" = "Button";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "Ubs-RN-FDf"; */
+"Ubs-RN-FDf.normalTitle" = "Button";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "YJh-yg-Q9T"; */
+"YJh-yg-Q9T.normalTitle" = "Button";
+
+/* Class = "UILabel"; text = "Resignation Date"; ObjectID = "aiU-rX-PzW"; */
+"aiU-rX-PzW.text" = "Resignation Date";
+
+/* Class = "UITextField"; placeholder = "reason"; ObjectID = "cpt-X8-43G"; */
+"cpt-X8-43G.placeholder" = "reason";
+
+/* Class = "UILabel"; text = "Trans Date"; ObjectID = "fuu-sV-ewf"; */
+"fuu-sV-ewf.text" = "Trans Date";
+
+/* Class = "UILabel"; text = "Request Statues"; ObjectID = "m78-4z-ee1"; */
+"m78-4z-ee1.text" = "Request Statues";
+
+/* Class = "UILabel"; text = "Date Of Discharge"; ObjectID = "n5D-o9-ps8"; */
+"n5D-o9-ps8.text" = "Date Of Discharge";
+
+/* Class = "UILabel"; text = "Trans Date"; ObjectID = "of8-Es-Yba"; */
+"of8-Es-Yba.text" = "Trans Date";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "pfV-QM-BYi"; */
+"pfV-QM-BYi.normalTitle" = "Button";
+
+/* Class = "UILabel"; text = "Service End Date"; ObjectID = "tS5-go-UNG"; */
+"tS5-go-UNG.text" = "Service End Date";
+
+/* Class = "UILabel"; text = "Trans Date"; ObjectID = "u1p-Ib-bCZ"; */
+"u1p-Ib-bCZ.text" = "Trans Date";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "u9q-JN-AKG"; */
+"u9q-JN-AKG.normalTitle" = "Button";
+
+/* Class = "UILabel"; text = "Trans Date"; ObjectID = "vF6-jw-WXY"; */
+"vF6-jw-WXY.text" = "Trans Date";
+
+/* Class = "UILabel"; text = "reason"; ObjectID = "wf2-AF-azE"; */
+"wf2-AF-azE.text" = "reason";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "yth-5p-1g7"; */
+"yth-5p-1g7.normalTitle" = "Button";

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="17701" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="17703"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" id="gTV-IL-0wX" customClass="CategoryCollectionView" customModule="PrimeCareHR" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="94" height="54"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="94" height="54"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="vUO-FY-AGv" customClass="RoundUIView" customModule="PrimeCareHR" customModuleProvider="target">
+                        <rect key="frame" x="5" y="48" width="89" height="4"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="4" id="Agt-jP-VJ9"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="boolean" keyPath="addShadow" value="YES"/>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="WKf-dA-L44">
+                        <rect key="frame" x="5" y="17" width="89" height="21"/>
+                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstItem="vUO-FY-AGv" firstAttribute="bottom" secondItem="ZTg-uK-7eu" secondAttribute="bottom" constant="-2" id="16k-Fn-Hpg"/>
+                <constraint firstItem="ZTg-uK-7eu" firstAttribute="leading" secondItem="vUO-FY-AGv" secondAttribute="leading" constant="-5" id="4HN-N4-akH"/>
+                <constraint firstAttribute="trailing" secondItem="WKf-dA-L44" secondAttribute="trailing" id="CZb-La-Fyf"/>
+                <constraint firstItem="vUO-FY-AGv" firstAttribute="trailing" secondItem="ZTg-uK-7eu" secondAttribute="trailing" id="ChX-DX-P6q"/>
+                <constraint firstItem="WKf-dA-L44" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" constant="5" id="Xac-31-TXA"/>
+                <constraint firstItem="vUO-FY-AGv" firstAttribute="top" secondItem="WKf-dA-L44" secondAttribute="bottom" constant="10" id="aFw-jA-WJn"/>
+            </constraints>
+            <size key="customSize" width="94" height="54"/>
+            <connections>
+                <outlet property="categoryName" destination="WKf-dA-L44" id="AL3-Zp-NcO"/>
+                <outlet property="categoryNameView" destination="vUO-FY-AGv" id="hUd-VD-pI3"/>
+            </connections>
+            <point key="canvasLocation" x="-105.79710144927537" y="50.223214285714285"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

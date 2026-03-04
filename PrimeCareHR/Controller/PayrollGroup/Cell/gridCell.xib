@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="17701" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="17703"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" rowHeight="78" id="KGk-i7-Jjw" customClass="gridCell" customModule="PrimeCareHR" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="330" height="78"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="330" height="78"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <stackView opaque="NO" clipsSubviews="YES" contentMode="scaleToFill" distribution="fillEqually" translatesAutoresizingMaskIntoConstraints="NO" id="Vbu-rg-kQU">
+                        <rect key="frame" x="5" y="0.0" width="320" height="78"/>
+                        <subviews>
+                            <label opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Labelqweqw" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ILA-te-Meg">
+                                <rect key="frame" x="0.0" y="0.0" width="106.5" height="78"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="TvL-n4-UI3">
+                                <rect key="frame" x="106.5" y="0.0" width="107" height="78"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="N8f-vF-MXx">
+                                <rect key="frame" x="213.5" y="0.0" width="106.5" height="78"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                    </stackView>
+                    <view hidden="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="nOl-Jb-rWQ">
+                        <rect key="frame" x="228.5" y="38" width="86.5" height="2"/>
+                        <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="2" id="KkU-tH-teQ"/>
+                        </constraints>
+                    </view>
+                </subviews>
+                <constraints>
+                    <constraint firstAttribute="bottom" secondItem="Vbu-rg-kQU" secondAttribute="bottom" id="Fi2-7i-fMI"/>
+                    <constraint firstItem="nOl-Jb-rWQ" firstAttribute="leading" secondItem="N8f-vF-MXx" secondAttribute="leading" constant="10" id="Ilp-bI-0ib"/>
+                    <constraint firstItem="Vbu-rg-kQU" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" id="K6W-BR-Jp5"/>
+                    <constraint firstAttribute="trailing" secondItem="Vbu-rg-kQU" secondAttribute="trailing" constant="5" id="Osr-NT-dXU"/>
+                    <constraint firstItem="nOl-Jb-rWQ" firstAttribute="centerY" secondItem="N8f-vF-MXx" secondAttribute="centerY" id="m0l-Aa-O89"/>
+                    <constraint firstItem="nOl-Jb-rWQ" firstAttribute="trailing" secondItem="N8f-vF-MXx" secondAttribute="trailing" constant="-10" id="nY6-rU-1NC"/>
+                    <constraint firstItem="Vbu-rg-kQU" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="5" id="v5O-uX-e96"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="bndLabel" destination="TvL-n4-UI3" id="Fv5-u0-DkF"/>
+                <outlet property="deducationView" destination="nOl-Jb-rWQ" id="0dY-l1-hsn"/>
+                <outlet property="numberLabel" destination="ILA-te-Meg" id="3zb-vg-5G3"/>
+                <outlet property="valueLabel" destination="N8f-vF-MXx" id="Asf-kC-WAL"/>
+            </connections>
+            <point key="canvasLocation" x="-30.434782608695656" y="22.767857142857142"/>
+        </tableViewCell>
+    </objects>
+</document>

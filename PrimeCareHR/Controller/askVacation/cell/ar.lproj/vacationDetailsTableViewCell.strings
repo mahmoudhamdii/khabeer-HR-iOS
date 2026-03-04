@@ -1,0 +1,15 @@
+
+/* Class = "UILabel"; text = "Discount"; ObjectID = "JGy-Km-7FD"; */
+"JGy-Km-7FD.text" = "تخفيض";
+
+/* Class = "UILabel"; text = "To"; ObjectID = "UDu-RB-z91"; */
+"UDu-RB-z91.text" = "الي";
+
+/* Class = "UILabel"; text = "(%)"; ObjectID = "dRa-fZ-imz"; */
+"dRa-fZ-imz.text" = "(%)";
+
+/* Class = "UILabel"; text = "Total Days"; ObjectID = "e6h-36-GmW"; */
+"e6h-36-GmW.text" = "مجموع الأيام";
+
+/* Class = "UILabel"; text = "From"; ObjectID = "h2V-m0-9Bw"; */
+"h2V-m0-9Bw.text" = "من";
