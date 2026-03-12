@@ -103,13 +103,15 @@ class SplashVC: UIViewController {
 
         // رسالة تحديث
         let label = UILabel()
-        label.text = "يرجى تحديث التطبيق لمتابعة الاستخدام"
+        let message = LanguageManager.isArabic() ? "يرجى تحديث التطبيق لمتابعة الاستخدام":"You Must Update App"
+        label.text = message
         label.textAlignment = .center
         label.numberOfLines = 0
         label.frame = CGRect(x: 20, y: self.view.center.y - 50, width: self.view.frame.width - 40, height: 100)
         view.addSubview(label)
 
         // زر Update
+        let update = LanguageManager.isArabic() ? "تحديث التطبيق":"Update The App"
         let button = UIButton(type: .system)
         button.setTitle("تحديث التطبيق", for: .normal)
         button.titleLabel?.font = .boldSystemFont(ofSize: 18)
@@ -231,9 +233,9 @@ extension SplashVC {
 
     func showForceUpdatePopup(trackUrl: String) {
 
-        
+        let message = LanguageManager.isArabic() ? "يرجى تحديث التطبيق لمتابعة الاستخدام":"You Must Update App"
         OPEN_HINT_POPUP(container: self,
-                        message: "يرجى تحديث التطبيق لمتابعة الاستخدام",
+                        message: message,
                         dismiss: false) {
 
             // App Store 
