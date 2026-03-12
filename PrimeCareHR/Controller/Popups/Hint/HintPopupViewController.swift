@@ -52,7 +52,9 @@ class HintPopupViewController: UIViewController {
     override func viewDidLoad() {
         super.viewDidLoad()
         self.view.backgroundColor = .fromHex(hex: "000000", alpha: 0.25)
-        self.view.addGestureRecognizer(UITapGestureRecognizer(target: self, action: #selector(closePopup)))
+        if dismiss {
+            self.view.addGestureRecognizer(UITapGestureRecognizer(target: self, action: #selector(closePopup)))
+        }
         viewBackground.addGestureRecognizer(UITapGestureRecognizer(target: self, action: nil))
         labelMessage.text = message
     }

@@ -165,6 +165,7 @@
 		A29E21F929659A280064444C /* DateExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = A29E21F829659A280064444C /* DateExtension.swift */; };
 		A29E21FB2965A41E0064444C /* AttendanceViewControllerExtensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = A29E21FA2965A41E0064444C /* AttendanceViewControllerExtensions.swift */; };
 		A2C5835D2945E6E20011A81B /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = A2C5835C2945E6E20011A81B /* GoogleService-Info.plist */; };
+		AF2B046F2F61AB7800A00497 /* AppUpdateManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF2B046E2F61AB5F00A00497 /* AppUpdateManager.swift */; };
 		D054B7A1CBA1549C9CAE48ED /* Pods_PrimeCareHR.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D88A3A9F3AA8F808747C0955 /* Pods_PrimeCareHR.framework */; };
 /* End PBXBuildFile section */
 
@@ -348,6 +349,7 @@
 		A29E21F829659A280064444C /* DateExtension.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DateExtension.swift; sourceTree = "<group>"; };
 		A29E21FA2965A41E0064444C /* AttendanceViewControllerExtensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AttendanceViewControllerExtensions.swift; sourceTree = "<group>"; };
 		A2C5835C2945E6E20011A81B /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		AF2B046E2F61AB5F00A00497 /* AppUpdateManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppUpdateManager.swift; sourceTree = "<group>"; };
 		D88A3A9F3AA8F808747C0955 /* Pods_PrimeCareHR.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_PrimeCareHR.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -898,6 +900,7 @@
 		A264A6CE2609F2D6007CB9C5 /* Extensions */ = {
 			isa = PBXGroup;
 			children = (
+				AF2B046E2F61AB5F00A00497 /* AppUpdateManager.swift */,
 				A264A6E12609F306007CB9C5 /* DateExtensions.swift */,
 				A264A6E52609F306007CB9C5 /* DoubleExtension.swift */,
 				A264A6E62609F306007CB9C5 /* extensions.swift */,
@@ -1178,6 +1181,7 @@
 				5E5BFC83262EEFC2001C4FDB /* EvauationListVC.swift in Sources */,
 				5E4FD47A26148D4E00EB388F /* VacationReturnVC.swift in Sources */,
 				5ED932FF261A12D100C4B3AC /* period.swift in Sources */,
+				AF2B046F2F61AB7800A00497 /* AppUpdateManager.swift in Sources */,
 				5E4F43552621B31200B97853 /* DoucmentViewController.swift in Sources */,
 				5E6420562622EFFD0042AFBC /* ShowCAtegoryImages+CollectionView.swift in Sources */,
 				5ECF743A260A295600B506E9 /* HomeViewControllerCollectionView.swift in Sources */,
@@ -1537,7 +1541,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.8;
+				MARKETING_VERSION = 1.9;
 				PRODUCT_BUNDLE_IDENTIFIER = com.primecare.kahbeerhr;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
@@ -1569,7 +1573,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.8;
+				MARKETING_VERSION = 1.9;
 				PRODUCT_BUNDLE_IDENTIFIER = com.primecare.kahbeerhr;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";

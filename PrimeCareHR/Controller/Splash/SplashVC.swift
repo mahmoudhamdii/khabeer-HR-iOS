@@ -5,6 +5,10 @@
 //  Created by mohamed elmaazy on 3/23/21.
 //
 //197.50.215.42:210
+//
+//  SplashVC.swift
+//  PrimeCareHR
+//
 
 import UIKit
 
@@ -14,9 +18,14 @@ class SplashVC: UIViewController {
     @IBOutlet weak var textFieldUser: UITextField!
     @IBOutlet weak var textFieldPassword: UITextField!
     @IBOutlet weak var viewLogin: RoundUIView!
-    
+
     var apiCalled = false
-    
+
+    override func viewDidAppear(_ animated: Bool) {
+        super.viewDidAppear(animated)
+        checkForForceUpdate()
+    }
+
     override func viewDidLoad() {
         super.viewDidLoad()
         viewLogin.addGestureRecognizer(UITapGestureRecognizer(target: self, action: #selector(checkLogin)))
@@ -28,15 +37,98 @@ class SplashVC: UIViewController {
         #endif
         UserDefaults.standard.removeObject(forKey: "SavedPerson")
     }
-    
+
     override func viewWillAppear(_ animated: Bool) {
-//        let internetUser = UserDefaults.standard.getInternetUser()
-//        let internetPassword = UserDefaults.standard.getInternetPassword()
-//        if internetUser != "" && internetUser != "" {
-            scrollView.isHidden = true
-//            login(user: internetUser, password: internetPassword
-//        }
-        
+        super.viewWillAppear(animated)
+        scrollView.isHidden = true
+    }
+
+    // MARK: - Force Update Logic
+
+    private func checkForForceUpdate() {
+
+        guard let bundleId = Bundle.main.bundleIdentifier else { return }
+
+        let urlString = "https://itunes.apple.com/lookup?bundleId=\(bundleId)"
+        guard let url = URL(string: urlString) else { return }
+
+        URLSession.shared.dataTask(with: url) { data, _, error in
+
+            if let error = error {
+                print("Update Check Error:", error.localizedDescription)
+            }
+
+            guard let data = data else {
+                print("No data from Apple API")
+                return
+            }
+
+            if let json = try? JSONSerialization.jsonObject(with: data) as? [String: Any],
+               let results = json["results"] as? [[String: Any]],
+               let storeVersion = results.first?["version"] as? String,
+               let trackUrl = results.first?["trackViewUrl"] as? String {
+
+                let currentVersion = Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String ?? "0"
+                let currentBuild = Bundle.main.infoDictionary?["CFBundleVersion"] as? String ?? "0"
+
+                print("Current Version:", currentVersion)
+                print("Current Build:", currentBuild)
+                print("Store Version:", storeVersion)
+
+                let needUpdate = currentVersion.compare(storeVersion, options: .numeric) == .orderedAscending
+
+                DispatchQueue.main.async {
+
+                    if needUpdate {
+                        print("⚠️ Update Required")
+                        self.showForceUpdatePopup(trackUrl: trackUrl)
+                    } else {
+                        print("✅ App is up to date")
+                        self.proceedToApp()
+                    }
+
+                }
+            }
+
+        }.resume()
+    }
+
+    private func showForceUpdate(trackUrl: String) {
+
+        // نخفي كل عناصر الـ login
+        self.scrollView.isHidden = true
+        self.viewLogin.isHidden = true
+        self.textFieldUser.isHidden = true
+        self.textFieldPassword.isHidden = true
+
+        // رسالة تحديث
+        let label = UILabel()
+        label.text = "يرجى تحديث التطبيق لمتابعة الاستخدام"
+        label.textAlignment = .center
+        label.numberOfLines = 0
+        label.frame = CGRect(x: 20, y: self.view.center.y - 50, width: self.view.frame.width - 40, height: 100)
+        view.addSubview(label)
+
+        // زر Update
+        let button = UIButton(type: .system)
+        button.setTitle("تحديث التطبيق", for: .normal)
+        button.titleLabel?.font = .boldSystemFont(ofSize: 18)
+        button.frame = CGRect(x: 50, y: self.view.center.y + 70, width: view.frame.width - 100, height: 50)
+        button.addTarget(self, action: #selector(openAppStore(_:)), for: .touchUpInside)
+        view.addSubview(button)
+
+        // تخزين رابط التطبيق في button
+        button.accessibilityHint = trackUrl
+    }
+
+    @objc private func openAppStore(_ sender: UIButton) {
+        if let urlStr = sender.accessibilityHint,
+           let url = URL(string: urlStr.replacingOccurrences(of: "https://", with: "itms-apps://")) {
+            UIApplication.shared.open(url)
+        }
+    }
+
+    private func proceedToApp() {
         DispatchQueue.main.asyncAfter(deadline: .now() + 2.0) {
             if UserDefaults.standard.getUser() != nil {
                 self.navigationController?.pushViewController(HomeViewController(), animated: true)
@@ -45,7 +137,9 @@ class SplashVC: UIViewController {
             }
         }
     }
-    
+
+    // MARK: - Login Logic
+
     @objc func checkLogin() {
         if textFieldUser.text == "" {
             OPEN_HINT_POPUP(container: self, message: "Please enter the internet user")
@@ -56,15 +150,13 @@ class SplashVC: UIViewController {
             login(user: textFieldUser.text!, password: textFieldPassword.text!)
         }
     }
-    
+
     func login(user: String, password: String) {
-//        showIndicator()
         let parameters = "username1=\(user)&username=\(user.toBase64())&password1=\(password)&password=\(password.toBase64())&actionType=umlogin&userIpMac=.&language=0"
-        let postData =  parameters.data(using: .utf8)
+        let postData = parameters.data(using: .utf8)
 
         var request = URLRequest(url: URL(string: "Https://197.50.197.110:8887")!,timeoutInterval: Double.infinity)
         request.addValue("application/x-www-form-urlencoded", forHTTPHeaderField: "Content-Type")
-
         request.httpMethod = "POST"
         request.httpBody = postData
         print("Https://197.50.197.110:8887")
@@ -77,7 +169,6 @@ class SplashVC: UIViewController {
                 DispatchQueue.main.async {
                     self.scrollView.isHidden = false
                     OPEN_HINT_POPUP(container: self, message: error?.localizedDescription ?? "Error in connection")
-                    print("http://197.50.197.110:8887: Data is null")
                 }
                 return
             }
@@ -89,12 +180,11 @@ class SplashVC: UIViewController {
                     DispatchQueue.main.async {
                         self.scrollView.isHidden = false
                         OPEN_HINT_POPUP(container: self, message: "Error in parsing")
-                        print("http://197.50.197.110:8887: Fail in parsing")
                     }
                 } else {
                     switch result ?? "" {
                     case "User is online":
-                        print("http://197.50.197.110:8887: Sucess")
+                        print("Login Success")
                         UserDefaults.standard.setInternetUser(user)
                         UserDefaults.standard.setInternetPassword(password)
                         DispatchQueue.main.asyncAfter(deadline: .now() + 1.0) {
@@ -104,47 +194,54 @@ class SplashVC: UIViewController {
                             } else {
                                 self.navigationController?.pushViewController(LoginVC(), animated: true)
                             }
-                         }
-                        break
+                        }
                     default:
                         DispatchQueue.main.async {
-                            print("http://197.50.197.110:8887: Fail in default")
                             if self.apiCalled {
                                 self.scrollView.isHidden = false
-                                OPEN_HINT_POPUP(container: self, message: "Login faild")
+                                OPEN_HINT_POPUP(container: self, message: "Login failed")
                             } else {
                                 self.apiCalled = true
                                 self.login(user: user, password: password)
                             }
                         }
-                        break
                     }
                 }
             } else {
                 DispatchQueue.main.async {
                     self.scrollView.isHidden = false
                     OPEN_HINT_POPUP(container: self, message: "Error in parsing")
-                    print("http://197.50.197.110:8887: Fail in html parsing")
                 }
             }
         }
-
         task.resume()
     }
 }
 
 extension String {
-
     func fromBase64() -> String? {
-        guard let data = Data(base64Encoded: self) else {
-            return nil
-        }
-
+        guard let data = Data(base64Encoded: self) else { return nil }
         return String(data: data, encoding: .utf8)
     }
-
     func toBase64() -> String {
         return Data(self.utf8).base64EncodedString()
     }
+}
+extension SplashVC {
 
+    func showForceUpdatePopup(trackUrl: String) {
+
+        
+        OPEN_HINT_POPUP(container: self,
+                        message: "يرجى تحديث التطبيق لمتابعة الاستخدام",
+                        dismiss: false) {
+
+            // App Store 
+            let urlStr = trackUrl.replacingOccurrences(of: "https://", with: "itms-apps://")
+            if let url = URL(string: urlStr) {
+                UIApplication.shared.open(url)
+            }
+
+        }
+    }
 }
