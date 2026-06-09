@@ -95,7 +95,12 @@ class LoginVC: UIViewController {
             return
         }
       showIndicator(true)
-      let id = UIDevice.current.identifierForVendor?.uuidString ?? ""
+      var id = UIDevice.current.identifierForVendor?.uuidString ?? ""
+      #if DEBUG
+      id = "EAAE238C-373B-46F9-815D-0BC73F2389B3"
+      #else
+      id = UIDevice.current.identifierForVendor?.uuidString ?? ""
+      #endif
       let params = ["USER_ID": userText.text ?? "", "USERPASSWORD": password.text ?? "","USER_MOBILE_UNIQUE_KEY":id]
         login(params)
         
